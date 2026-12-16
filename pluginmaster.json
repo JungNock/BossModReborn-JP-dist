@@ -3,7 +3,7 @@
     "Author": "The Combat Reborn Team / NiGuangOwO / Jung (JP)",
     "Name": "BossMod Reborn (JP)",
     "InternalName": "BossModReborn",
-    "AssemblyVersion": "7.5.8.1701",
+    "AssemblyVersion": "7.5.8.1702",
     "Description": "NiGuangOwO版BossMod Rebornを日本語化し、日本語/グローバル版クライアントで動くようゲームデータの言語を修正した非公式ビルドです。上流の更新を自動で取り込みます。不具合は上流ではなく本リポジトリへ報告してください。",
     "Punchline": "NiGuangOwO版BossMod Rebornの日本語化ビルド（日本語/グローバル版クライアント向け）",
     "ApplicableVersion": "any",
@@ -33,9 +33,9 @@
     "IsHide": false,
     "IsTestingExclusive": false,
     "DownloadCount": 0,
-    "LastUpdate": 1797454798,
-    "DownloadLinkInstall": "https://github.com/JungNock/BossModReborn-JP-dist/releases/download/v7.5.8.1701/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/JungNock/BossModReborn-JP-dist/releases/download/v7.5.8.1701/latest.zip",
-    "DownloadLinkTesting": "https://github.com/JungNock/BossModReborn-JP-dist/releases/download/v7.5.8.1701/latest.zip"
+    "LastUpdate": 1797455741,
+    "DownloadLinkInstall": "https://github.com/JungNock/BossModReborn-JP-dist/releases/download/v7.5.8.1702/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/JungNock/BossModReborn-JP-dist/releases/download/v7.5.8.1702/latest.zip",
+    "DownloadLinkTesting": "https://github.com/JungNock/BossModReborn-JP-dist/releases/download/v7.5.8.1702/latest.zip"
   }
 ]
