@@ -3,7 +3,7 @@
     "Author": "The Combat Reborn Team / NiGuangOwO / Jung (JP)",
     "Name": "BossMod Reborn (JP)",
     "InternalName": "BossModReborn",
-    "AssemblyVersion": "7.5.8.3904",
+    "AssemblyVersion": "7.5.8.4001",
     "Description": "NiGuangOwO版BossMod Rebornを日本語化し、日本語/グローバル版クライアントで動くようゲームデータの言語を修正した非公式ビルドです。上流の更新を自動で取り込みます。不具合は上流ではなく本リポジトリへ報告してください。",
     "Punchline": "NiGuangOwO版BossMod Rebornの日本語化ビルド（日本語/グローバル版クライアント向け）",
     "ApplicableVersion": "any",
@@ -29,13 +29,13 @@
     ],
     "IconUrl": "https://raw.githubusercontent.com/FFXIV-CombatReborn/RebornAssets/main/IconAssets/BMR_Icon.png",
     "AcceptsFeedback": false,
-    "Changelog": "upstream 7.5.8.39 (14eef3966a2eddcf3f8f183bab8199e65fc3c131)",
+    "Changelog": "upstream 7.5.8.40 (f62bad2ecfe958cd9fb4e723ffc7e398c18b7702)",
     "IsHide": false,
     "IsTestingExclusive": false,
     "DownloadCount": 0,
-    "LastUpdate": 1798574424,
-    "DownloadLinkInstall": "https://github.com/JungNock/BossModReborn-JP-dist/releases/download/v7.5.8.3904/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/JungNock/BossModReborn-JP-dist/releases/download/v7.5.8.3904/latest.zip",
-    "DownloadLinkTesting": "https://github.com/JungNock/BossModReborn-JP-dist/releases/download/v7.5.8.3904/latest.zip"
+    "LastUpdate": 1798833314,
+    "DownloadLinkInstall": "https://github.com/JungNock/BossModReborn-JP-dist/releases/download/v7.5.8.4001/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/JungNock/BossModReborn-JP-dist/releases/download/v7.5.8.4001/latest.zip",
+    "DownloadLinkTesting": "https://github.com/JungNock/BossModReborn-JP-dist/releases/download/v7.5.8.4001/latest.zip"
   }
 ]
